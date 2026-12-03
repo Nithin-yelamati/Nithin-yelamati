@@ -1,0 +1,62 @@
+{
+  "login": "Nithin-yelamati",
+  "name": "Nithin Yelamati",
+  "roles": ["Aspiring AI Engineer", "Python Developer", "Full-Stack Developer", "Agentic AI Developer"],
+  "location": "Hyderabad, Telangana, India",
+  "college": "VITS Hyderabad · B.Tech ECE · 2022–2026",
+  "college_full": "Vignan Institute of Technology and Science",
+  "learning": "Agentic AI · Multi-Agent Systems · LLMs · RAG",
+  "status": "building AI agents",
+  "learning_list": [
+    "Agentic AI and Multi-Agent Systems",
+    "Large Language Models (LLMs)",
+    "Generative AI",
+    "AI Automation and Workflow Engineering",
+    "Retrieval-Augmented Generation (RAG)",
+    "DevOps and Cloud Technologies",
+    "Advanced Python Development"
+  ],
+  "orbit": ["python", "django", "react", "fastapi", "gemini", "n8n", "git", "postgresql"],
+  "rings": [
+    {"title": "LANGUAGES & WEB", "color": "#FF8A3D",
+     "items": ["python", "java", "c", "javascript", "typescript", "html5", "css3", "react", "tailwind", "bootstrap", "sql", "webdev"]},
+    {"title": "BACKEND & DATA", "color": "#FFD45C",
+     "items": ["django", "fastapi", "streamlit", "postgresql", "sqlite", "firebase", "rest", "jwt", "pandas", "numpy", "excel", "analytics"]},
+    {"title": "AI & TOOLING", "color": "#8FD694",
+     "items": ["ml", "dl", "genai", "llm", "agents", "agentic", "prompt", "gemini", "n8n", "opencv", "git", "github"]}
+  ],
+  "chat": [
+    ["hey! who's this?", "Nithin — ECE grad from VITS, Hyderabad. Now building with AI."],
+    ["what do you build?", "AI agents, Django apps and Python tools that save people time."],
+    ["what are you learning right now?", "Agentic AI, multi-agent systems, LLMs and RAG."],
+    ["coolest thing you've shipped?", "A college ERP where students log in with face recognition."]
+  ],
+  "projects": [
+    {"repo": "vits-ams", "title": "VITS Academic Management System",
+     "desc": ["Full-stack college ERP: students, faculty, attendance,", "exams, fees and placements, plus face-recognition login."],
+     "lang": "Python", "lang_color": "#3572A5", "tech": ["django", "python", "sqlite", "opencv", "bootstrap"]},
+    {"repo": "nithins-coding-lab", "title": "Nithin's Coding Lab",
+     "desc": ["Browser-based Python practice platform that runs code", "in-browser with Pyodide and tracks progress in Firebase."],
+     "lang": "JavaScript", "lang_color": "#F1E05A", "tech": ["javascript", "html5", "css3", "firebase", "python"]},
+    {"repo": "echoverse", "title": "EchoVerse",
+     "desc": ["AI audiobook creator: turns text, DOCX and PPTX files", "into speech with translation and tone options."],
+     "lang": "Python", "lang_color": "#3572A5", "tech": ["python", "streamlit"]},
+    {"repo": "my-chatbot-app", "title": "Gemini Chatbot",
+     "desc": ["Conversational LLM chatbot built on Google Gemini", "with a clean Streamlit chat interface."],
+     "lang": "Python", "lang_color": "#3572A5", "tech": ["python", "streamlit", "gemini"]}
+  ],
+  "platforms": [
+    {"name": "LeetCode", "icon": "leetcode", "handle": null, "url": null, "solved": null, "goal": 500, "extra": null},
+    {"name": "CodeChef", "icon": "codechef", "handle": null, "url": null, "solved": null, "goal": 300, "extra": null},
+    {"name": "GeeksforGeeks", "icon": "geeksforgeeks", "handle": null, "url": null, "solved": null, "goal": 300, "extra": null},
+    {"name": "HackerRank", "icon": "hackerrank", "handle": null, "url": null, "solved": null, "goal": 200, "extra": null}
+  ],
+  "links": [
+    {"label": "GitHub", "icon": "github", "url": "https://github.com/Nithin-yelamati"},
+    {"label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/nithin-yelamati-273513290/"},
+    {"label": "Email", "icon": "gmail", "url": "mailto:nithinyelamati621@gmail.com"},
+    {"label": "Portfolio", "icon": "portfolio", "url": "https://nithin-yelamati.github.io/portfolio/"},
+    {"label": "Coding Lab", "icon": "codinglab", "url": "https://nithin-yelamati.github.io/nithins-coding-lab/"}
+  ],
+  "footer": "Thanks for stopping by — let's build something that scales."
+}
