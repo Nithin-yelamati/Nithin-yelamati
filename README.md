@@ -3,6 +3,8 @@
 
 <a href="https://github.com/Nithin-yelamati"><img src="./profile/cards/header.svg" alt="Nithin Yelamati — Aspiring AI Engineer · Python Developer · Full-Stack Developer · Agentic AI Developer" width="100%"/></a>
 
+<img src="./profile/mittu.svg" alt="Mittu, my python pet that eats commits" width="100%"/>
+
 <img src="https://komarev.com/ghpvc/?username=Nithin-yelamati&label=profile%20views&color=FF8A3D&style=flat-square" alt="profile views"/>
 
 <img src="./profile/cards/about.svg" alt="About me — chat" width="100%"/>
